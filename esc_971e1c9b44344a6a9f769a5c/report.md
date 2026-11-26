@@ -283,3 +283,9 @@ Each block gives the index-page excerpt, then the exact sentences behind each CS
 - D4: form-sd-heating-pull3.csv — 8 data rows, SHA-256 `b6652fdd9d4d02966b987e5ace6a1e04db41cad15a0317ff7e2e37d9861482cf`
 
 All three CSVs have exactly the columns: key, company, cik, accession, filing date, reporting year, exhibit filed, inquiry conclusion, smelters identified, smelter basis, smelters conformant, audit mentioned, covered countries. One row per company and filing, sorted by company then filing date. Key = cik|accession. Quotes copied exactly; empty when not stated.
+
+```synmerco-data
+b6652fdd9d4d02966b987e5ace6a1e04db41cad15a0317ff7e2e37d9861482cf form-sd-heating-pull1.csv
+b6652fdd9d4d02966b987e5ace6a1e04db41cad15a0317ff7e2e37d9861482cf form-sd-heating-pull2.csv
+b6652fdd9d4d02966b987e5ace6a1e04db41cad15a0317ff7e2e37d9861482cf form-sd-heating-pull3.csv
+```
